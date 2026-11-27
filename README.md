@@ -139,10 +139,25 @@ This is an independent project and is not officially affiliated with Bitfocus or
 **Developed by Media4Kids**
 
 https://media.song4kids.com/
-<img width="1024" height="600" alt="ESP32_20261127_231212" src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" />
-<img width="1024" height="600" alt="ESP32_20261127_231202" src="https://github.com/user-attachments/assets/428bd797-5856-4225-b95d-671d35d6eb33" />
-<img width="1024" height="600" alt="ESP32_20261127_231150" src="https://github.com/user-attachments/assets/992a696b-0166-4d78-a679-98b5a10d4367" />
-<img width="1024" height="600" alt="ESP32_20261127_231057" src="https://github.com/user-attachments/assets/1b3c1868-6920-4c80-8028-bceaae0eaf11" />
-<img width="1024" height="600" alt="ESP32_20261127_231037" src="https://github.com/user-attachments/assets/b8e5c44d-c5fe-405b-bd11-bf397e001d50" />
-<img width="1024" height="600" alt="ESP32_20261127_230935" src="https://github.com/user-attachments/assets/72971d7c-98c7-4154-827b-b2c6d773db38" />
+
+**Screenshots**
+ATEM Mini Pro
 <img width="1024" height="600" alt="ESP32_20261127_230918" src="https://github.com/user-attachments/assets/bf9ce96c-43c3-467b-8fba-91be22164c12" />
+
+PTZ
+<img width="1024" height="600" alt="ESP32_20261127_230935" src="https://github.com/user-attachments/assets/72971d7c-98c7-4154-827b-b2c6d773db38" />
+
+ProPresenter
+<img width="1024" height="600" alt="ESP32_20261127_231037" src="https://github.com/user-attachments/assets/b8e5c44d-c5fe-405b-bd11-bf397e001d50" />
+
+OBS Studio
+<img width="1024" height="600" alt="ESP32_20261127_231057" src="https://github.com/user-attachments/assets/1b3c1868-6920-4c80-8028-bceaae0eaf11" />
+
+Network Setting
+<img width="1024" height="600" alt="ESP32_20261127_231150" src="https://github.com/user-attachments/assets/992a696b-0166-4d78-a679-98b5a10d4367" />
+
+Companion Setting
+<img width="1024" height="600" alt="ESP32_20261127_231202" src="https://github.com/user-attachments/assets/428bd797-5856-4225-b95d-671d35d6eb33" />
+
+Display Setting
+<img width="1024" height="600" alt="ESP32_20261127_231212" src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" />
