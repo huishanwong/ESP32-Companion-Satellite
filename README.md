@@ -4,6 +4,8 @@
 
 ESP32 Companion Satellite is a low-cost, network-connected touchscreen control surface designed for Bitfocus Companion. Built around an ESP32-P4 with a 7-inch capacitive touchscreen, it provides a 32-key control interface inspired by the Elgato Stream Deck XL.
 
+<img width="939" height="1080" alt="HowItWorks" src="https://github.com/user-attachments/assets/b3a28b04-1470-4d81-ae8e-e9ef0d5de845" />
+
 ## Why This Project?
 
 The Elgato Stream Deck XL is an excellent control surface for live production, broadcasting, presentations, and AV automation. However, its relatively high price can make it difficult to justify purchasing multiple units, particularly for churches, small production teams, and budget-conscious users.
@@ -137,7 +139,6 @@ This is an independent project and is not officially affiliated with Bitfocus or
 **Developed by Media4Kids**
 
 https://media.song4kids.com/
-<img width="939" height="1080" alt="HowItWorks" src="https://github.com/user-attachments/assets/b3a28b04-1470-4d81-ae8e-e9ef0d5de845" />
 <img width="1024" height="600" alt="ESP32_20261127_231212" src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" />
 <img width="1024" height="600" alt="ESP32_20261127_231202" src="https://github.com/user-attachments/assets/428bd797-5856-4225-b95d-671d35d6eb33" />
 <img width="1024" height="600" alt="ESP32_20261127_231150" src="https://github.com/user-attachments/assets/992a696b-0166-4d78-a679-98b5a10d4367" />
