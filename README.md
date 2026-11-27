@@ -140,7 +140,9 @@ This is an independent project and is not officially affiliated with Bitfocus or
 
 https://media.song4kids.com/
 
-**Screenshots**
+---
+
+## Screenshots
 ATEM Mini Pro
 <img width="1024" height="600" alt="ESP32_20261127_230918" src="https://github.com/user-attachments/assets/bf9ce96c-43c3-467b-8fba-91be22164c12" />
 
