@@ -163,3 +163,7 @@ https://media.song4kids.com/
 
 **Display Setting**
 <img width="1024" height="600" alt="ESP32_20261127_231212" src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" />
+
+**Web Utility**
+<img width="884" height="1188" alt="WebUtility1" src="https://github.com/user-attachments/assets/0dc29116-f929-4546-942e-7e0599f56d40" />
+<img width="884" height="1188" alt="WebUtility2" src="https://github.com/user-attachments/assets/13dfa4b3-fd0c-4025-a321-eebf3845f0bb" />
