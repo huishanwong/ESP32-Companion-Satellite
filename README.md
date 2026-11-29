@@ -2,61 +2,79 @@
 
 ### An affordable 32-key touchscreen control surface for Bitfocus Companion
 
-ESP32 Companion Satellite is a low-cost, network-connected touchscreen control surface designed for Bitfocus Companion. Built around an ESP32-P4 with a 7-inch capacitive touchscreen, it provides a 32-key control interface inspired by the Elgato Stream Deck XL.
+**32 virtual keys. One touchscreen. A fraction of the cost.**
 
-<img width="939" height="1080" alt="HowItWorks" src="https://github.com/user-attachments/assets/b3a28b04-1470-4d81-ae8e-e9ef0d5de845" />
+ESP32 Companion Satellite is a low-cost, network-connected touchscreen control surface for [Bitfocus Companion](https://bitfocus.io/companion). Built around an ESP32-P4 development board with a 7-inch capacitive touchscreen, it provides 32 full-colour virtual keys in an 8 × 4 layout inspired by the Elgato Stream Deck XL.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bf9ce96c-43c3-467b-8fba-91be22164c12" width="48%" alt="ATEM Mini Pro control surface">
+  <img src="https://github.com/user-attachments/assets/72971d7c-98c7-4154-827b-b2c6d773db38" width="48%" alt="PTZ camera control surface">
+</p>
+
+> [!IMPORTANT]
+> This is **not a standalone Bitfocus Companion system**. Bitfocus Companion must be running on a separate Windows PC, Mac, Linux computer or Raspberry Pi. The ESP32-P4 acts solely as a network-connected control surface.
 
 ## Why This Project?
 
-The Elgato Stream Deck XL is an excellent control surface for live production, broadcasting, presentations, and AV automation. However, its relatively high price can make it difficult to justify purchasing multiple units, particularly for churches, small production teams, and budget-conscious users.
+The Elgato Stream Deck XL is an excellent control surface for live production, broadcasting, presentations and AV automation. However, its relatively high price can make purchasing multiple units difficult to justify, particularly for churches, small production teams and budget-conscious users.
 
-This project explores a more affordable alternative using a commercially available ESP32-P4 touchscreen development board.
+This project explores a more affordable alternative using a commercially available ESP32-P4 touchscreen development board. Instead of individual physical LCD keys, it uses a single capacitive touchscreen to simulate the 32-key layout of a Stream Deck XL.
 
-Instead of physical LCD keys, the device uses a large capacitive touchscreen to provide 32 full-colour virtual buttons, arranged in an 8 × 4 layout.
+The aim is to make additional Companion control surfaces more accessible without the cost of purchasing multiple dedicated hardware controllers.
 
 ## How It Works
 
-**This device is NOT a standalone Bitfocus Companion system.**
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3a28b04-1470-4d81-ae8e-e9ef0d5de845" width="560" alt="System architecture showing the ESP32 control surface, Companion host and controlled equipment">
+</p>
 
-Bitfocus Companion must be running on a separate computer, such as:
+The ESP32-P4 connects to a separate Companion host over the local network using the Companion Satellite protocol.
 
-- Windows PC
-- Mac
-- Linux PC
-- Raspberry Pi
+- Companion sends button images and feedback to the ESP32-P4.
+- The ESP32-P4 displays these images as interactive touchscreen buttons.
+- Touch-based button presses are sent back to Companion.
+- Companion executes the configured actions and controls the connected equipment and software.
 
-The ESP32-P4 connects to the Companion server over a local network using the Companion Satellite protocol.
+All button configurations, actions, connections and automation logic are managed by Bitfocus Companion, not by the ESP32 itself.
 
-It acts purely as a remote control surface, receiving button images and feedback from Companion and sending touch-based button presses back to the server.
-
-All button configurations, actions, connections, and automation logic are managed by Bitfocus Companion, not by the ESP32 itself.
-
-The device supports both wired Ethernet and wireless Wi-Fi connections. No permanent USB connection to the Companion host computer is required.
+Both wired Ethernet and wireless Wi-Fi are supported. No permanent USB connection to the Companion host is required, although the ESP32 board requires its own USB-C power supply.
 
 ## Key Features
 
-- 32 full-colour virtual buttons in an 8 × 4 layout
-- 7-inch capacitive touchscreen
-- 1024 × 600 display resolution
-- Real-time button image and feedback updates
+### Control Surface
+
+- 32 full-colour virtual buttons in a fixed 8 × 4 layout
+- 7-inch capacitive touchscreen with 1024 × 600 resolution
 - Companion Satellite protocol support
-- Wired Ethernet connectivity
-- Wireless Wi-Fi connectivity
-- Automatic network and Companion reconnection
+- Real-time button image and feedback updates
+- Progressive button image updates
+
+### Network Connectivity
+
+- Wired Ethernet and wireless Wi-Fi
 - Built-in Wi-Fi network scanner
-- On-device configuration with a virtual keyboard
+- Automatic network and Companion reconnection
+- Network status and Wi-Fi signal indicators
+- Customisable mDNS hostname
+
+### On-device Configuration
+
+- Dedicated Network, Companion and Display settings tabs
+- On-screen virtual keyboard
 - Persistent configuration storage
 - Adjustable display brightness
-- Customisable mDNS hostname
-- Network status and Wi-Fi signal indicators
 - FPS and CPU usage monitoring
-- Built-in web-based screen capture utility
+
+### Web Utility
+
+- Browser-based screen capture and preview
 - PNG and BMP screenshot downloads
-- Web-based diagnostic information and downloadable reports
+- Device, network and performance diagnostics
+- Downloadable diagnostic reports
 
 ## Hardware
 
-The current firmware is developed and tested using the following hardware:
+The current firmware has been developed and tested on the following touchscreen development board:
 
 | Specification | Details |
 |---|---|
@@ -70,28 +88,76 @@ The current firmware is developed and tested using the following hardware:
 | Ethernet | 100 Mbps RJ45 |
 | Power Supply | USB-C |
 
-Support for other ESP32-P4 touchscreen boards has not yet been tested.
+Compatibility with other ESP32-P4 touchscreen boards has not yet been tested.
 
 ## Typical Applications
 
 - Church AV and live streaming
-- Live video production
-- Broadcast control
+- Live video production and broadcast control
 - PTZ camera control
 - Presentation control
 - Audio and lighting control
 - Studio automation
 - Additional Companion control surfaces
 
+## Screenshots
+
+### Control Surface Examples
+
+The following screenshots show example button configurations managed by Bitfocus Companion. They are not built-in equipment-specific control modules in the ESP32 firmware.
+
+<table>
+  <tr>
+    <th>ATEM Mini Pro</th>
+    <th>PTZ Camera Control</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/bf9ce96c-43c3-467b-8fba-91be22164c12" width="512" alt="ATEM Mini Pro buttons"></td>
+    <td><img src="https://github.com/user-attachments/assets/72971d7c-98c7-4154-827b-b2c6d773db38" width="512" alt="PTZ camera buttons"></td>
+  </tr>
+  <tr>
+    <th>ProPresenter</th>
+    <th>OBS Studio</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/b8e5c44d-c5fe-405b-bd11-bf397e001d50" width="512" alt="ProPresenter buttons"></td>
+    <td><img src="https://github.com/user-attachments/assets/1b3c1868-6920-4c80-8028-bceaae0eaf11" width="512" alt="OBS Studio buttons"></td>
+  </tr>
+</table>
+
+### On-device Settings
+
+<table>
+  <tr>
+    <th>Network</th>
+    <th>Companion</th>
+    <th>Display</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/992a696b-0166-4d78-a679-98b5a10d4367" width="340" alt="Network settings"></td>
+    <td><img src="https://github.com/user-attachments/assets/428bd797-5856-4225-b95d-671d35d6eb33" width="340" alt="Companion settings"></td>
+    <td><img src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" width="340" alt="Display settings"></td>
+  </tr>
+</table>
+
 ## Built-in Web Utility
 
-The device includes a lightweight web interface accessible from a computer, tablet, or smartphone on the same local network.
+The device includes a lightweight web interface accessible from a computer, tablet or smartphone on the same local network.
 
-The default address is:
+Default address: **[http://esp32-companion.local/](http://esp32-companion.local/)**
 
-http://esp32-companion.local/
+If mDNS is unavailable on your network, use the device's IP address instead.
 
-The web utility provides two main functions:
+<table>
+  <tr>
+    <th>Screen Capture</th>
+    <th>Diagnostics</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/0dc29116-f929-4546-942e-7e0599f56d40" width="442" alt="Screen Capture web utility"></td>
+    <td><img src="https://github.com/user-attachments/assets/13dfa4b3-fd0c-4025-a321-eebf3845f0bb" width="442" alt="Diagnostics web utility"></td>
+  </tr>
+</table>
 
 ### Screen Capture
 
@@ -103,25 +169,41 @@ The web utility provides two main functions:
 
 - Device and firmware information
 - Network and Companion connection status
-- Memory usage
-- Display performance
+- Memory usage and display performance
 - Button image processing statistics
 - Reconnection statistics
-- Downloadable diagnostic reports
+- Copy or download diagnostic reports
+
+Diagnostic information is refreshed manually rather than continuously in the background.
+
+## Camera & Privacy
+
+Although the development board includes an onboard camera, this firmware does not initialise or use it.
+
+- No camera drivers are used by the application.
+- No camera image capture, recording or streaming is implemented.
+- The screen capture utility reads only the LCD framebuffer, not the camera.
+- The Wi-Fi password is not included in diagnostic reports.
+
+The built-in HTTP interface does not currently require authentication and is intended for use on a trusted local network. Do not expose it directly to the internet.
+
+The camera is unused at the application level; this does not imply that its electrical power supply has been physically disconnected.
 
 ## Project Status
 
 **Current development version: v0.13.2**
 
-The project is currently feature-complete and undergoing real-world testing before its first official public release.
+The project is feature-complete and undergoing real-world testing before its first official public release.
 
-The following items are planned for the public release:
+### Planned for Public Release
 
-- Firmware binaries
-- Installation instructions
-- User documentation
-- Source code
-- Browser-based firmware installer, subject to compatibility testing
+- [ ] Real-world stability testing
+- [ ] Source code and third-party driver licensing review
+- [ ] Firmware binaries
+- [ ] Installation instructions
+- [ ] User documentation
+- [ ] Browser-based firmware installer (subject to compatibility testing)
+- [ ] v1.0.0 official release
 
 ## Acknowledgements
 
@@ -136,42 +218,7 @@ This is an independent project and is not officially affiliated with Bitfocus or
 
 ---
 
-**Developed by Media4Kids**
-
-https://media.song4kids.com/
-
----
-
-## Screenshots
-**ATEM Mini Pro**
-
-<img width="1024" height="600" alt="ESP32_20261127_230918" src="https://github.com/user-attachments/assets/bf9ce96c-43c3-467b-8fba-91be22164c12" />
-
-**PTZ**
-
-<img width="1024" height="600" alt="ESP32_20261127_230935" src="https://github.com/user-attachments/assets/72971d7c-98c7-4154-827b-b2c6d773db38" />
-
-**ProPresenter**
-
-<img width="1024" height="600" alt="ESP32_20261127_231037" src="https://github.com/user-attachments/assets/b8e5c44d-c5fe-405b-bd11-bf397e001d50" />
-
-**OBS Studio**
-
-<img width="1024" height="600" alt="ESP32_20261127_231057" src="https://github.com/user-attachments/assets/1b3c1868-6920-4c80-8028-bceaae0eaf11" />
-
-**Network Setting**
-
-<img width="1024" height="600" alt="ESP32_20261127_231150" src="https://github.com/user-attachments/assets/992a696b-0166-4d78-a679-98b5a10d4367" />
-
-**Companion Setting**
-
-<img width="1024" height="600" alt="ESP32_20261127_231202" src="https://github.com/user-attachments/assets/428bd797-5856-4225-b95d-671d35d6eb33" />
-
-**Display Setting**
-
-<img width="1024" height="600" alt="ESP32_20261127_231212" src="https://github.com/user-attachments/assets/88805da9-14b4-457d-98c9-3be42583cf5c" />
-
-**Web Utility**
-
-<img width="884" height="1188" alt="WebUtility1" src="https://github.com/user-attachments/assets/0dc29116-f929-4546-942e-7e0599f56d40" />
-<img width="884" height="1188" alt="WebUtility2" src="https://github.com/user-attachments/assets/13dfa4b3-fd0c-4025-a321-eebf3845f0bb" />
+<p align="center">
+  <b>Developed by Media4Kids</b><br>
+  <a href="https://media.song4kids.com/">media.song4kids.com</a>
+</p>
