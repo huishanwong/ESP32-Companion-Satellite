@@ -14,6 +14,16 @@ ESP32 Companion Satellite is a low-cost, network-connected touchscreen control s
 > [!IMPORTANT]
 > This is **not a standalone Bitfocus Companion system**. Bitfocus Companion must be running on a separate Windows PC, Mac, Linux computer or Raspberry Pi. The ESP32-P4 acts solely as a network-connected control surface.
 
+## Quick Installation
+
+Install ESP32 Companion Satellite directly from your web browser.
+
+[![Web Installer](https://img.shields.io/badge/Web%20Installer-Install%20Firmware-blue?style=for-the-badge)](https://huishanwong.github.io/ESP32-Companion-Satellite/)
+
+**Current firmware: v0.13.2 (Preview)**
+
+No Arduino IDE or programming knowledge is required. Please check the supported hardware and read the installation warnings before proceeding.
+
 ## Why This Project?
 
 The Elgato Stream Deck XL is an excellent control surface for live production, broadcasting, presentations and AV automation. However, its relatively high price can make purchasing multiple units difficult to justify, particularly for churches, small production teams and budget-conscious users.
@@ -78,8 +88,8 @@ The current firmware has been developed and tested on the following touchscreen 
 
 | Specification | Details |
 |---|---|
-| Development Board | JC1060P470C_I_W_Y |
-| Processor | ESP32-P4 |
+| Development Board | JC1060P470C_I_W_Y (V2) |
+| Processor | ESP32-P4 (before v3.0) |
 | Wireless Connectivity | ESP32-C6 |
 | Display | 7-inch capacitive touchscreen |
 | Resolution | 1024 × 600 |
@@ -191,19 +201,38 @@ The camera is unused at the application level; this does not imply that its elec
 
 ## Project Status
 
-**Current development version: v0.13.2**
+**Current firmware version: v0.13.2**
 
-The project is feature-complete and undergoing real-world testing before its first official public release.
+**Release status: Preview**
 
-### Planned for Public Release
+The core functionality has been implemented and tested on the supported ESP32-P4 development board.
 
-- [ ] Real-world stability testing
-- [ ] Source code and third-party driver licensing review
-- [ ] Firmware binaries
-- [ ] Installation instructions
-- [ ] User documentation
-- [ ] Browser-based firmware installer (subject to compatibility testing)
+The browser-based Web Installer has been successfully tested.
+
+The project is currently undergoing real-world testing.
+
+### Firmware Installation
+
+The Web Installer is the intended official installation method for ESP32 Companion Satellite.
+
+[Open Web Installer](https://huishanwong.github.io/ESP32-Companion-Satellite/)
+
+### Development Roadmap
+
+- [x] Core control surface functionality
+- [x] Ethernet and Wi-Fi connectivity
+- [x] On-device configuration
+- [x] Screen Capture and Diagnostics
+- [x] Browser-based firmware installer
+- [ ] Third-party software licensing review
+- [ ] Extended real-world stability testing
 - [ ] v1.0.0 official release
+
+### Feedback and Support
+
+Bug reports, compatibility reports and feature suggestions are welcome.
+
+[Report an Issue on GitHub](https://github.com/huishanwong/ESP32-Companion-Satellite/issues)
 
 ## Acknowledgements
 
