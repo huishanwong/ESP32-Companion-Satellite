@@ -20,6 +20,10 @@ Install ESP32 Companion Satellite directly from your web browser.
 
 [![Web Installer](https://img.shields.io/badge/Web%20Installer-Install%20Firmware-blue?style=for-the-badge)](https://huishanwong.github.io/ESP32-Companion-Satellite/)
 
+> [!IMPORTANT]
+> Use USB-C Port 7 (Full-Speed) when installing
+> the firmware via the Web Installer.
+
 **Current firmware: v0.13.2 (Preview)**
 
 No Arduino IDE or programming knowledge is required. Please check the supported hardware and read the installation warnings before proceeding.
@@ -99,6 +103,24 @@ The current firmware has been developed and tested on the following touchscreen 
 | Power Supply | USB-C |
 
 Compatibility with other ESP32-P4 touchscreen boards has not yet been tested.
+
+### USB-C Port Selection
+
+The ESP32-P4 development board has two USB-C ports:
+
+| USB-C Port | Recommended Use |
+|---|---|
+| Port 7 (Full-Speed) | Firmware installation and serial communication |
+| Port 9 (High-Speed) | Normal operation and power supply |
+
+If your computer does not detect the device:
+
+- Make sure you are using Port 7.
+- Use a USB cable that supports data transfer.
+- Connect directly to your computer without a USB hub.
+- Try a USB-A to USB-C cable if a USB-C to USB-C cable does not work.
+
+After installation, disconnect the board and reconnect it to a stable USB power supply via Port 9.
 
 ## Typical Applications
 
