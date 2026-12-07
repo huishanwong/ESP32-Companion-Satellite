@@ -28,6 +28,21 @@ Install ESP32 Companion Satellite directly from your web browser.
 
 No Arduino IDE or programming knowledge is required. Please check the supported hardware and read the installation warnings before proceeding.
 
+> [!WARNING]
+> Different LCD revisions have been reported for this development board. The precompiled firmware has been tested on the developer's hardware, but may not work correctly on earlier LCD revisions. Before installing, obtain the original factory firmware and recovery instructions from your supplier, and back up the existing flash if possible. Do not proceed if you are unsure about hardware compatibility or cannot restore the original firmware.
+
+## Build from Source (Advanced Users)
+
+The Arduino application source code is available for users who wish to compile, customise or adapt the firmware for their specific hardware.
+
+- [Arduino Source Code](src/ESP32_Companion_Satellite/)
+- [Build Instructions](src/ESP32_Companion_Satellite/BUILD.md)
+- [Third-Party Dependencies](src/ESP32_Companion_Satellite/THIRD_PARTY.md)
+
+Some third-party hardware driver files are not included because their redistribution permissions have not been confirmed. Obtain the appropriate drivers from your board manufacturer or supplier. The build instructions and dependency list are preliminary and have not yet been verified through a complete clean build.
+
+Hardware compatibility reports and contributions are welcome.
+
 ## Why This Project?
 
 The Elgato Stream Deck XL is an excellent control surface for live production, broadcasting, presentations and AV automation. However, its relatively high price can make purchasing multiple units difficult to justify, particularly for churches, small production teams and budget-conscious users.
@@ -103,6 +118,14 @@ The current firmware has been developed and tested on the following touchscreen 
 | Power Supply | USB-C |
 
 Compatibility with other ESP32-P4 touchscreen boards has not yet been tested.
+
+### LCD Hardware Compatibility
+
+Different LCD revisions have been reported, including earlier and newer versions of the display. A community user reported resolving display corruption by modifying two hardware driver files. The exact changes and compatibility across revisions have not yet been verified.
+
+If you experience horizontal lines, incorrect colours or a black screen, the display driver may be incompatible with your hardware. A black screen combined with unavailable network access may also indicate a firmware startup or configuration problem.
+
+Do not repeatedly flash incompatible firmware. Check the board and LCD revision, consult the supplier's recovery instructions and, if necessary, restore the original factory firmware. Advanced users may refer to the [Build Instructions](src/ESP32_Companion_Satellite/BUILD.md) to investigate using revision-specific drivers.
 
 ### USB-C Port Selection
 
@@ -235,7 +258,7 @@ The project is currently undergoing real-world testing.
 
 ### Firmware Installation
 
-The Web Installer is the intended official installation method for ESP32 Companion Satellite.
+The Web Installer is the recommended installation method for compatible hardware. Advanced users can also [build from source](src/ESP32_Companion_Satellite/) using Arduino IDE and the appropriate hardware drivers.
 
 [Open Web Installer](https://huishanwong.github.io/ESP32-Companion-Satellite/)
 
@@ -246,6 +269,10 @@ The Web Installer is the intended official installation method for ESP32 Compani
 - [x] On-device configuration
 - [x] Screen Capture and Diagnostics
 - [x] Browser-based firmware installer
+- [x] Arduino application source code published
+- [ ] Verify complete build instructions and third-party dependencies
+- [ ] Investigate compatibility with additional LCD revisions
+- [ ] Improve firmware recovery and troubleshooting guidance
 - [ ] Third-party software licensing review
 - [ ] Extended real-world stability testing
 - [ ] v1.0.0 official release
